@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG - Seleção de Herói</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        .character-image {
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+   
+    <header id="main-header">
+        <h1>Escolha seu Herói</h1>
+    </header>
+
+    <main class="character-selection">
+
+        <div class="card card-warrior">
+            <img class="character-image" src="d3e78fc3-de7c-4b4f-8aec-d5194c544fe1.jfif" id="foto_guerreira" alt="Um imponente guerreiro com sua armadura e espada">
+            <h2 class="character-title">Guerreira⚔️</h2>
+            <div>
+          <button onclick="window.open('guerreira.html', '_blank')">
+        </div>
+Guerreira
+</button>
+
+        </div>
+
+        <div class="card card-mage">
+            <img class="character-image" src="./public/images/mago.png" alt="Uma maga concentrando uma bola de fogo em suas mãos">
+            <h2 class="character-title">Mago 🧙</h2>
+        </div>
+
+        <div class="card card-mage">
+            <img class="character-image" alt="">
+            <h2 class="character-title">Esqueci o nome</h2>
+        </div>
+
+        <div class="card card-mage">
+            <img class="character-image" alt="">
+            <h2 class="character-title">Não sei ainda</h2>
+        </div>
+
+    </main>
+
+<script>
+    const imgGuerreira = document.getElementById('foto_guerreira');
+
+    imgGuerreira.addEventListener('mouseover', () => {
+        imgGuerreira.style.transform = 'scale(1.1)';
+        imgGuerreira.style.borderColor = '#f0c040';
+        imgGuerreira.style.boxShadow = '0 0 15px #f0c040'; // brilho ✨
+    });
+
+    imgGuerreira.addEventListener('mouseout', () => {
+        imgGuerreira.style.transform = 'scale(1)';
+        imgGuerreira.style.borderColor = 'transparent';
+        imgGuerreira.style.boxShadow = 'none';
+    });
+</script>
+
+</body>
+</html>
